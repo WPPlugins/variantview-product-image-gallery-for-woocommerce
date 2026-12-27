@@ -1,0 +1,590 @@
+# Copyright (C) 2026 malun728
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: VariantView – Product Image Gallery for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/variantview-product-image-gallery-for-woocommerce\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-11T17:30:16+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: variantview-product-image-gallery-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: variantview-product-image-gallery-for-woocommerce.php
+msgid "VariantView – Product Image Gallery for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: variantview-product-image-gallery-for-woocommerce.php
+msgid "https://wordpress.org/plugins/variantview-product-image-gallery-for-woocommerce/"
+msgstr ""
+
+#. Description of the plugin
+#: variantview-product-image-gallery-for-woocommerce.php
+msgid "Turn the WooCommerce product gallery into a responsive image slider with thumbnails, lightbox, zoom and unlimited extra images for each variation."
+msgstr ""
+
+#. Author of the plugin
+#: variantview-product-image-gallery-for-woocommerce.php
+msgid "malun728"
+msgstr ""
+
+#. Author URI of the plugin
+#: variantview-product-image-gallery-for-woocommerce.php
+msgid "https://profiles.wordpress.org/malun728/"
+msgstr ""
+
+#: includes/class-image-sizes.php:76
+msgid "Original uploaded image"
+msgstr ""
+
+#: includes/class-image-sizes.php:121
+msgid "No image sizes found."
+msgstr ""
+
+#: includes/class-variation-images.php:106
+msgid "Additional Images"
+msgstr ""
+
+#: includes/class-variation-images.php:107
+msgid "Add Images"
+msgstr ""
+
+#: includes/class-variation-images.php:108
+msgid "Edit Images"
+msgstr ""
+
+#: includes/class-variation-images.php:109
+msgid "Remove Images"
+msgstr ""
+
+#: includes/functions.php:66
+msgid "Get help"
+msgstr ""
+
+#: includes/functions.php:66
+#: src/Options.php:42
+msgid "Help & Support"
+msgstr ""
+
+#: includes/functions.php:67
+msgid "Rate this plugin »"
+msgstr ""
+
+#: includes/functions.php:133
+msgid "Open image in lightbox"
+msgstr ""
+
+#: includes/functions.php:177
+msgid "You are using the Divi theme."
+msgstr ""
+
+#: includes/functions.php:178
+msgid "If your product page was built with the Divi builder, turn on \"Divi Compatibility\" in the \"Tools\" section. Otherwise the gallery will not display correctly."
+msgstr ""
+
+#: includes/techbella-framework/classes/admin-options.class.php:174
+msgid "Error while saving the changes."
+msgstr ""
+
+#: includes/techbella-framework/classes/admin-options.class.php:347
+msgid "Settings successfully imported."
+msgstr ""
+
+#: includes/techbella-framework/classes/admin-options.class.php:359
+#: includes/techbella-framework/classes/admin-options.class.php:375
+msgid "Default settings restored."
+msgstr ""
+
+#: includes/techbella-framework/classes/admin-options.class.php:421
+msgid "Settings saved."
+msgstr ""
+
+#: includes/techbella-framework/classes/admin-options.class.php:608
+msgid "You have unsaved changes, save your changes!"
+msgstr ""
+
+#: includes/techbella-framework/classes/admin-options.class.php:610
+msgid "show all settings"
+msgstr ""
+
+#: includes/techbella-framework/classes/admin-options.class.php:612
+msgid "Search..."
+msgstr ""
+
+#: includes/techbella-framework/classes/admin-options.class.php:615
+#: includes/techbella-framework/classes/admin-options.class.php:738
+msgid "Save"
+msgstr ""
+
+#: includes/techbella-framework/classes/admin-options.class.php:615
+#: includes/techbella-framework/classes/admin-options.class.php:738
+msgid "Saving..."
+msgstr ""
+
+#: includes/techbella-framework/classes/admin-options.class.php:616
+#: includes/techbella-framework/classes/admin-options.class.php:739
+msgid "Reset Section"
+msgstr ""
+
+#: includes/techbella-framework/classes/admin-options.class.php:616
+#: includes/techbella-framework/classes/admin-options.class.php:739
+msgid "Are you sure to reset this section options?"
+msgstr ""
+
+#: includes/techbella-framework/classes/admin-options.class.php:617
+#: includes/techbella-framework/classes/admin-options.class.php:740
+msgid "Reset All"
+msgstr ""
+
+#: includes/techbella-framework/classes/admin-options.class.php:617
+#: includes/techbella-framework/classes/admin-options.class.php:740
+#: includes/techbella-framework/fields/backup/backup.php:31
+msgid "Reset"
+msgstr ""
+
+#: includes/techbella-framework/classes/admin-options.class.php:617
+#: includes/techbella-framework/classes/admin-options.class.php:740
+msgid "Are you sure you want to reset all settings to default values?"
+msgstr ""
+
+#: includes/techbella-framework/classes/admin-options.class.php:715
+#: includes/techbella-framework/fields/radio/radio.php:75
+#: includes/techbella-framework/fields/select/select.php:112
+msgid "No data available."
+msgstr ""
+
+#: includes/techbella-framework/classes/setup.class.php:534
+msgid "Are you sure?"
+msgstr ""
+
+#. translators: %s: minimum number of characters to type.
+#: includes/techbella-framework/classes/setup.class.php:536
+#, php-format
+msgid "Please enter %s or more characters"
+msgstr ""
+
+#: includes/techbella-framework/classes/setup.class.php:537
+msgid "Searching..."
+msgstr ""
+
+#: includes/techbella-framework/classes/setup.class.php:538
+msgid "No results found."
+msgstr ""
+
+#: includes/techbella-framework/classes/setup.class.php:595
+msgid "Oops! Not allowed."
+msgstr ""
+
+#: includes/techbella-framework/classes/setup.class.php:663
+#: includes/techbella-framework/classes/setup.class.php:667
+msgid "Field not found!"
+msgstr ""
+
+#: includes/techbella-framework/fields/backup/backup.php:26
+msgid "Import"
+msgstr ""
+
+#: includes/techbella-framework/fields/backup/backup.php:29
+msgid "Export & Download"
+msgstr ""
+
+#: includes/techbella-framework/fields/gallery/gallery.php:20
+msgid "Add Gallery"
+msgstr ""
+
+#: includes/techbella-framework/fields/gallery/gallery.php:21
+msgid "Edit Gallery"
+msgstr ""
+
+#: includes/techbella-framework/fields/gallery/gallery.php:22
+msgid "Clear"
+msgstr ""
+
+#: includes/techbella-framework/fields/switcher/switcher.php:20
+msgid "On"
+msgstr ""
+
+#: includes/techbella-framework/fields/switcher/switcher.php:21
+msgid "Off"
+msgstr ""
+
+#: includes/techbella-framework/functions/actions.php:14
+#: includes/techbella-framework/functions/actions.php:55
+#: includes/techbella-framework/functions/actions.php:109
+msgid "Error: You do not have permission to do that."
+msgstr ""
+
+#: includes/techbella-framework/functions/actions.php:21
+#: includes/techbella-framework/functions/actions.php:61
+#: includes/techbella-framework/functions/actions.php:116
+msgid "Error: Invalid nonce verification."
+msgstr ""
+
+#: includes/techbella-framework/functions/actions.php:25
+#: includes/techbella-framework/functions/actions.php:67
+#: includes/techbella-framework/functions/actions.php:120
+msgid "Error: Invalid key."
+msgstr ""
+
+#: includes/techbella-framework/functions/actions.php:75
+#: includes/techbella-framework/functions/actions.php:82
+msgid "Error: The response is not a valid JSON response."
+msgstr ""
+
+#: includes/techbella-framework/functions/validate.php:14
+#: includes/techbella-framework/functions/validate.php:86
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: includes/techbella-framework/functions/validate.php:32
+#: includes/techbella-framework/functions/validate.php:106
+msgid "Please enter a valid number."
+msgstr ""
+
+#: includes/techbella-framework/functions/validate.php:50
+#: includes/techbella-framework/functions/validate.php:126
+msgid "This field is required."
+msgstr ""
+
+#: includes/techbella-framework/functions/validate.php:68
+#: includes/techbella-framework/functions/validate.php:146
+msgid "Please enter a valid URL."
+msgstr ""
+
+#: src/Bootstrap.php:72
+msgid "Thanks for using VariantView – Product Image Gallery for WooCommerce."
+msgstr ""
+
+#: src/Bootstrap.php:72
+msgid "If you can spare a minute, please help us by leaving a review on WordPress.org."
+msgstr ""
+
+#: src/Bootstrap.php:74
+msgid "Happy To Help"
+msgstr ""
+
+#: src/Bootstrap.php:75
+msgid "Maybe later"
+msgstr ""
+
+#: src/Bootstrap.php:76
+msgid "Hide Notification"
+msgstr ""
+
+#: src/Options.php:37
+msgid "Gallery Settings"
+msgstr ""
+
+#: src/Options.php:57
+msgid "Slider Setup"
+msgstr ""
+
+#: src/Options.php:65
+msgid "Transition Effect"
+msgstr ""
+
+#: src/Options.php:68
+msgid "How the gallery moves from one product image to the next."
+msgstr ""
+
+#: src/Options.php:70
+msgid "Slide"
+msgstr ""
+
+#: src/Options.php:71
+msgid "Fade"
+msgstr ""
+
+#: src/Options.php:79
+msgid "Transition Speed"
+msgstr ""
+
+#: src/Options.php:80
+msgid "How long the slide or fade takes, in milliseconds."
+msgstr ""
+
+#: src/Options.php:91
+msgid "Loop Images"
+msgstr ""
+
+#: src/Options.php:92
+msgid "Go back to the first image after the last one."
+msgstr ""
+
+#: src/Options.php:97
+msgid "Auto-Fit Height"
+msgstr ""
+
+#: src/Options.php:99
+msgid "Adjust the gallery height to match each image."
+msgstr ""
+
+#: src/Options.php:105
+msgid "Drag to Slide"
+msgstr ""
+
+#: src/Options.php:106
+msgid "Let visitors drag the image with the mouse to change slides."
+msgstr ""
+
+#: src/Options.php:111
+msgid "Autoplay"
+msgstr ""
+
+#: src/Options.php:117
+msgid "Pause on Hover"
+msgstr ""
+
+#: src/Options.php:118
+msgid "Stop autoplay while the mouse is over the image or dots."
+msgstr ""
+
+#: src/Options.php:126
+msgid "Autoplay Delay"
+msgstr ""
+
+#: src/Options.php:132
+msgid "Time between slides. 1000 ms = 1 second."
+msgstr ""
+
+#: src/Options.php:139
+msgid "Dot Indicators"
+msgstr ""
+
+#: src/Options.php:140
+msgid "Show small dots under the image to mark the current slide."
+msgstr ""
+
+#: src/Options.php:145
+msgid "Next / Previous Arrows"
+msgstr ""
+
+#: src/Options.php:146
+msgid "Show arrow buttons on the main product image."
+msgstr ""
+
+#: src/Options.php:153
+msgid "Arrow Color"
+msgstr ""
+
+#: src/Options.php:154
+msgid "Color of the arrow icons."
+msgstr ""
+
+#: src/Options.php:163
+msgid "Responsive Images (srcset)"
+msgstr ""
+
+#: src/Options.php:164
+msgid "Let the browser pick the best image size for the featured image."
+msgstr ""
+
+#: src/Options.php:177
+msgid "Lightbox Popup"
+msgstr ""
+
+#: src/Options.php:186
+msgid "Click a product image to view it full size in a popup."
+msgstr ""
+
+#: src/Options.php:187
+msgid "Open Images in Lightbox"
+msgstr ""
+
+#: src/Options.php:193
+msgid "Lightbox Background"
+msgstr ""
+
+#: src/Options.php:194
+msgid "Color behind the lightbox image."
+msgstr ""
+
+#: src/Options.php:203
+msgid "Lightbox Text Color"
+msgstr ""
+
+#: src/Options.php:204
+msgid "Color of the caption and image counter."
+msgstr ""
+
+#: src/Options.php:214
+msgid "Show Image Counter"
+msgstr ""
+
+#: src/Options.php:215
+msgid "Show the current image number (for example 2 / 6) in the top corner."
+msgstr ""
+
+#: src/Options.php:222
+msgid "Button Icon Color"
+msgstr ""
+
+#: src/Options.php:223
+msgid "Color of the lightbox buttons (close, zoom, play)."
+msgstr ""
+
+#: src/Options.php:232
+msgid "Button Background"
+msgstr ""
+
+#: src/Options.php:233
+msgid "Background color of the lightbox buttons."
+msgstr ""
+
+#: src/Options.php:247
+msgid "Image Zoom"
+msgstr ""
+
+#: src/Options.php:257
+msgid "Hover Zoom"
+msgstr ""
+
+#: src/Options.php:258
+msgid "Magnify the image when the mouse moves over it."
+msgstr ""
+
+#: src/Options.php:270
+msgid "Thumbnail Strip"
+msgstr ""
+
+#: src/Options.php:280
+msgid "Desktop"
+msgstr ""
+
+#: src/Options.php:287
+#: src/Options.php:361
+#: src/Options.php:393
+msgid "Visible Thumbnails"
+msgstr ""
+
+#: src/Options.php:288
+#: src/Options.php:362
+#: src/Options.php:394
+msgid "How many thumbnails are shown at once."
+msgstr ""
+
+#: src/Options.php:295
+#: src/Options.php:369
+#: src/Options.php:401
+msgid "Thumbnails per Scroll"
+msgstr ""
+
+#: src/Options.php:296
+#: src/Options.php:370
+#: src/Options.php:402
+msgid "How many thumbnails move when a thumbnail arrow is clicked."
+msgstr ""
+
+#: src/Options.php:305
+msgid "Thumbnail Arrows"
+msgstr ""
+
+#: src/Options.php:307
+msgid "Show previous / next arrows on the thumbnail strip."
+msgstr ""
+
+#: src/Options.php:313
+msgid "Thumbnail Style"
+msgstr ""
+
+#: src/Options.php:327
+msgid "Inactive Thumbnail Border"
+msgstr ""
+
+#: src/Options.php:328
+msgid "Border color of thumbnails that are not selected."
+msgstr ""
+
+#: src/Options.php:336
+msgid "Active Thumbnail Border"
+msgstr ""
+
+#: src/Options.php:337
+msgid "Border color of the selected thumbnail."
+msgstr ""
+
+#: src/Options.php:350
+msgid "Tablet"
+msgstr ""
+
+#: src/Options.php:355
+msgid "Tablet: screens from 768px to 1024px wide"
+msgstr ""
+
+#: src/Options.php:382
+msgid "Mobile"
+msgstr ""
+
+#: src/Options.php:387
+msgid "Mobile: screens narrower than 768px"
+msgstr ""
+
+#: src/Options.php:414
+msgid "Tools"
+msgstr ""
+
+#: src/Options.php:421
+msgid "Divi Compatibility"
+msgstr ""
+
+#: src/Options.php:422
+msgid "Turn on if your product page was built with the Divi page builder."
+msgstr ""
+
+#: src/Options.php:427
+msgid "Page Builder Shortcode"
+msgstr ""
+
+#: src/Options.php:428
+msgid "If you're using the Elementor, Divi or any other page Builders, paste this shortcode into your product page layout to show the gallery."
+msgstr ""
+
+#: src/Options.php:437
+msgid "Variation Image Loading"
+msgstr ""
+
+#: src/Options.php:438
+msgid "Choose when the gallery reloads (via AJAX) after a variation is selected.<br>-Only if variation has additional images: AJAX will trigger only when the selected variation includes extra gallery images<br>-Always trigger gallery on variation change: AJAX will run every time a variation is changed, even if that variation doesn't have gallery images."
+msgstr ""
+
+#: src/Options.php:440
+msgid "Only if variation has additional Images"
+msgstr ""
+
+#: src/Options.php:441
+msgid "Always trigger gallery on variation change"
+msgstr ""
+
+#: src/Options.php:448
+msgid "Main Image Size"
+msgstr ""
+
+#: src/Options.php:454
+msgid "Thumbnail Image Size"
+msgstr ""
+
+#: src/Options.php:460
+msgid "If the image size is not loading correctly on the single product page, because the image size you selected is not available for the product images. <br> To solve this problem download this plugin <a target=\"_blank\" href=\"https://wordpress.org/plugins/regenerate-thumbnails/\">Regenerate Thumbnails</a> and regenerate all images from \"Tools > Regenerate Thumbnails\" Menu"
+msgstr ""
+
+#: src/Options.php:471
+msgid "Import / Export"
+msgstr ""
+
+#: src/Product.php:322
+msgid "Previous image"
+msgstr ""
+
+#: src/Product.php:323
+msgid "Next image"
+msgstr ""
+
+#: variantview-product-image-gallery-for-woocommerce.php:81
+msgid "Settings"
+msgstr ""

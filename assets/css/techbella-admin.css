@@ -1,0 +1,33 @@
+/* Settings page and product editor. */
+.image_picker_image .techbella--image {
+    width: 200px;
+    overflow: hidden;
+}
+
+.image_picker_image img {
+    width: 100% !important;
+}
+
+.notice.techbella-plugin-review p {
+    font-size: 15px;
+}
+
+.notice.techbella-plugin-review {
+    border: 0px;
+    padding: 10px 20px;
+    margin-left: 0px;
+}
+
+.techbella-onload.techbella-variaiton-wrapper .techbella-title {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.techbella-onload.techbella-variaiton-wrapper  .techbella-field {
+
+    padding: 10px 30px;
+}
+
+.techbella-onload.techbella-variaiton-wrapper  .techbella-fieldset {
+    width: 100%;
+}

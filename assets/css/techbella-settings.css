@@ -1,0 +1,1230 @@
+/**
+ * TechBella settings page skin.
+ * Visual overrides only – no option, field or behaviour is changed here.
+ */
+
+.techbella.techbella-options {
+	--tb-navy: #0a1f8f;
+	--tb-blue: #1b6fe0;
+	--tb-sky: #1fa2ff;
+	--tb-ink: #101828;
+	--tb-text: #344054;
+	--tb-muted: #667085;
+	--tb-line: #e4e9f2;
+	--tb-soft: #f5f8fd;
+	--tb-tint: #e8f1ff;
+	--tb-danger: #d92d20;
+	margin: 20px 20px 0 2px;
+	max-width: 1240px;
+	font-size: 13px;
+	color: var(--tb-text);
+}
+
+/* ---------- Card ---------- */
+.techbella.techbella-options .techbella-container {
+	background: #fff;
+	border: 1px solid var(--tb-line);
+	border-radius: 14px;
+	box-shadow: 0 1px 2px rgba(16, 24, 40, 0.05), 0 12px 32px rgba(16, 24, 40, 0.07);
+	overflow: hidden;
+}
+
+/* ---------- Header ---------- */
+.techbella.techbella-options .techbella-header-inner {
+	background: linear-gradient(115deg, var(--tb-navy) 0%, #1552c9 55%, var(--tb-sky) 100%);
+	border: 0;
+	padding: 22px 28px;
+	box-shadow: none;
+}
+.techbella.techbella-options .techbella-header-inner h1 {
+	color: #fff;
+	font-size: 19px;
+	font-weight: 600;
+	letter-spacing: -0.01em;
+	line-height: 1.4;
+}
+.techbella.techbella-options .techbella-header-inner h1 small {
+	color: rgba(255, 255, 255, 0.72);
+	font-size: 12px;
+	font-weight: 400;
+	margin-left: 6px;
+}
+.techbella.techbella-options .techbella-header-left h1 .button {
+	margin-top: 12px;
+	height: 32px;
+	min-height: 32px;
+	line-height: 30px;
+	padding: 0 14px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 500;
+	color: #fff;
+	background: rgba(255, 255, 255, 0.14);
+	border: 1px solid rgba(255, 255, 255, 0.38);
+	box-shadow: none;
+}
+.techbella.techbella-options .techbella-header-left h1 .button:hover,
+.techbella.techbella-options .techbella-header-left h1 .button:focus {
+	background: rgba(255, 255, 255, 0.26);
+	color: #fff;
+}
+.techbella.techbella-options .techbella-header-left h1 .button.button-primary {
+	background: #fff;
+	border-color: #fff;
+	color: var(--tb-navy);
+}
+.techbella.techbella-options .techbella-header-left h1 .button.button-primary:hover {
+	background: #eef4ff;
+	color: var(--tb-navy);
+}
+
+.techbella.techbella-options .techbella-expand-all {
+	background: rgba(255, 255, 255, 0.16);
+	color: #fff;
+	border-radius: 8px;
+}
+.techbella.techbella-options .techbella-expand-all:hover {
+	background: rgba(255, 255, 255, 0.28);
+	color: #fff;
+}
+.techbella.techbella-options .techbella-search input {
+	background: rgba(255, 255, 255, 0.16);
+	border: 1px solid rgba(255, 255, 255, 0.28);
+	border-radius: 8px;
+	color: #fff;
+	box-shadow: none;
+}
+.techbella.techbella-options .techbella-search input::placeholder {
+	color: rgba(255, 255, 255, 0.7);
+}
+.techbella.techbella-options .techbella-search input:focus {
+	background: rgba(255, 255, 255, 0.24);
+	border-color: #fff;
+}
+.techbella.techbella-options .techbella-form-result {
+	border-radius: 8px;
+}
+
+/* ---------- Buttons (header + footer) ---------- */
+.techbella.techbella-options .techbella-buttons .button {
+	height: 34px;
+	min-height: 34px;
+	line-height: 32px;
+	padding: 0 16px;
+	border-radius: 8px;
+	font-weight: 600;
+	font-size: 13px;
+	box-shadow: none;
+	text-shadow: none;
+	transition: background-color 0.15s, color 0.15s, border-color 0.15s;
+}
+/* header: on gradient */
+.techbella.techbella-options .techbella-header .techbella-buttons .button-primary {
+	background: #fff;
+	border-color: #fff;
+	color: var(--tb-navy);
+}
+.techbella.techbella-options .techbella-header .techbella-buttons .button-primary:hover {
+	background: #eef4ff;
+}
+.techbella.techbella-options .techbella-header .techbella-buttons .techbella-reset-section,
+.techbella.techbella-options .techbella-header .techbella-buttons .techbella-reset-all {
+	background: transparent;
+	border: 1px solid rgba(255, 255, 255, 0.5);
+	color: #fff;
+}
+.techbella.techbella-options .techbella-header .techbella-buttons .techbella-reset-section:hover,
+.techbella.techbella-options .techbella-header .techbella-buttons .techbella-reset-all:hover {
+	background: rgba(255, 255, 255, 0.18);
+	border-color: #fff;
+}
+/* footer: on light */
+.techbella.techbella-options .techbella-footer {
+	background: var(--tb-soft);
+	border-top: 1px solid var(--tb-line);
+	padding: 16px 28px;
+	color: var(--tb-muted);
+}
+.techbella.techbella-options .techbella-footer .techbella-buttons .button-primary {
+	background: linear-gradient(115deg, var(--tb-navy), var(--tb-blue));
+	border-color: transparent;
+	color: #fff;
+}
+.techbella.techbella-options .techbella-footer .techbella-buttons .button-primary:hover {
+	filter: brightness(1.1);
+}
+.techbella.techbella-options .techbella-footer .techbella-buttons .techbella-reset-section {
+	background: #fff;
+	border: 1px solid #cfd6e4;
+	color: var(--tb-text);
+}
+.techbella.techbella-options .techbella-footer .techbella-buttons .techbella-reset-section:hover {
+	border-color: var(--tb-blue);
+	color: var(--tb-blue);
+}
+.techbella.techbella-options .techbella-footer .techbella-buttons .techbella-reset-all {
+	background: #fff;
+	border: 1px solid #f3b8b3;
+	color: var(--tb-danger);
+}
+.techbella.techbella-options .techbella-footer .techbella-buttons .techbella-reset-all:hover {
+	background: #fef3f2;
+}
+
+/* ---------- Side navigation ---------- */
+.techbella.techbella-options .techbella-nav-background {
+	background: var(--tb-soft);
+	border-right: 1px solid var(--tb-line);
+}
+.techbella.techbella-options .techbella-nav > ul {
+	padding: 14px 10px;
+	margin: 0;
+}
+.techbella.techbella-options .techbella-nav ul li a {
+	background: transparent;
+	border: 0;
+	border-radius: 8px;
+	color: var(--tb-text);
+	font-size: 13px;
+	font-weight: 500;
+	padding: 11px 14px;
+	margin-bottom: 2px;
+	transition: background-color 0.15s, color 0.15s;
+}
+.techbella.techbella-options .techbella-nav ul li a .techbella-tab-icon {
+	color: #98a2b3;
+	width: 18px;
+	margin-right: 8px;
+	text-align: center;
+}
+.techbella.techbella-options .techbella-nav ul li a:hover {
+	background: #eaf0fa;
+	color: var(--tb-ink);
+}
+.techbella.techbella-options .techbella-nav ul li a.techbella-active {
+	background: var(--tb-tint);
+	color: var(--tb-navy);
+	font-weight: 600;
+	box-shadow: inset 3px 0 0 var(--tb-blue);
+}
+.techbella.techbella-options .techbella-nav ul li a.techbella-active .techbella-tab-icon {
+	color: var(--tb-blue);
+}
+.techbella.techbella-options .techbella-nav ul li a.techbella-active:not(.techbella-arrow)::after {
+	display: none;
+}
+.techbella.techbella-options .techbella-nav ul ul {
+	padding: 2px 0 6px;
+}
+.techbella.techbella-options .techbella-nav ul ul li a {
+	background: transparent;
+	padding: 8px 14px 8px 40px;
+	font-size: 12.5px;
+	font-weight: 400;
+	color: var(--tb-muted);
+}
+.techbella.techbella-options .techbella-nav ul ul li a.techbella-active {
+	background: transparent;
+	box-shadow: none;
+	color: var(--tb-blue);
+	font-weight: 600;
+}
+
+/* ---------- Content / fields ---------- */
+.techbella.techbella-options .techbella-content {
+	background: #fff;
+}
+.techbella.techbella-options .techbella-section-title {
+	background: #fff;
+	border-bottom: 1px solid var(--tb-line);
+	padding: 18px 28px;
+}
+.techbella.techbella-options .techbella-section-title h3 {
+	color: var(--tb-ink);
+	font-size: 15px;
+	font-weight: 600;
+}
+.techbella.techbella-options .techbella-section-title .techbella-section-icon {
+	color: var(--tb-blue);
+}
+.techbella.techbella-options .techbella-content .techbella-field {
+	padding: 22px 28px;
+}
+.techbella.techbella-options .techbella-content .techbella-field + .techbella-field {
+	border-top: 1px solid #eef1f6;
+}
+.techbella.techbella-options .techbella-field .techbella-title h4 {
+	color: var(--tb-ink);
+	font-size: 13.5px;
+	font-weight: 600;
+}
+.techbella.techbella-options .techbella-field .techbella-desc-text,
+.techbella.techbella-options .techbella-field .techbella-subtitle-text {
+	color: var(--tb-muted);
+	font-size: 12.5px;
+}
+.techbella.techbella-options .techbella-field .techbella--text {
+	color: var(--tb-text);
+}
+
+/* inputs */
+.techbella.techbella-options .techbella-fieldset input[type="text"],
+.techbella.techbella-options .techbella-fieldset input[type="number"],
+.techbella.techbella-options .techbella-fieldset textarea,
+.techbella.techbella-options .techbella-fieldset select {
+	border: 1px solid #cfd6e4;
+	border-radius: 8px;
+	box-shadow: none;
+	color: var(--tb-ink);
+}
+.techbella.techbella-options .techbella-fieldset input[type="text"]:focus,
+.techbella.techbella-options .techbella-fieldset input[type="number"]:focus,
+.techbella.techbella-options .techbella-fieldset textarea:focus,
+.techbella.techbella-options .techbella-fieldset select:focus {
+	border-color: var(--tb-blue);
+	box-shadow: 0 0 0 3px rgba(27, 111, 224, 0.18);
+	outline: none;
+}
+.techbella.techbella-options .techbella-fieldset input.techbella--is-unit {
+	border-radius: 8px 0 0 8px;
+}
+.techbella.techbella-options .techbella-fieldset .techbella--unit {
+	background: var(--tb-soft);
+	border: 1px solid #cfd6e4;
+	border-left: 0;
+	border-radius: 0 8px 8px 0;
+	color: var(--tb-muted);
+}
+.techbella.techbella-options .techbella-fieldset input[type="radio"],
+.techbella.techbella-options .techbella-fieldset input[type="checkbox"] {
+	accent-color: var(--tb-blue);
+}
+
+/* switcher */
+.techbella.techbella-options .techbella--switcher {
+	background: #cfd6e4;
+	border-radius: 999px;
+	box-shadow: none;
+}
+.techbella.techbella-options .techbella--switcher.techbella--active {
+	background: var(--tb-blue);
+}
+.techbella.techbella-options .techbella--switcher .techbella--ball {
+	border-radius: 50%;
+	box-shadow: 0 1px 3px rgba(16, 24, 40, 0.3);
+}
+.techbella.techbella-options .techbella--switcher .techbella--on,
+.techbella.techbella-options .techbella--switcher .techbella--off {
+	font-size: 10px;
+	font-weight: 700;
+	letter-spacing: 0.04em;
+}
+
+/* range slider */
+.techbella.techbella-options .techbella-slider-ui {
+	background: #e4e9f2;
+	border: 0;
+	border-radius: 999px;
+	height: 6px;
+}
+.techbella.techbella-options .techbella-slider-ui .ui-slider-range {
+	background: linear-gradient(90deg, var(--tb-navy), var(--tb-sky));
+	border-radius: 999px;
+}
+.techbella.techbella-options .techbella-slider-ui .ui-slider-handle {
+	background: #fff;
+	border: 2px solid var(--tb-blue);
+	border-radius: 50%;
+	width: 16px;
+	height: 16px;
+	top: -5px;
+	margin-left: -8px;
+	box-shadow: 0 1px 3px rgba(16, 24, 40, 0.25);
+	cursor: grab;
+}
+
+/* notices inside the panel */
+.techbella.techbella-options .techbella-submessage {
+	border-radius: 0;
+	padding: 16px 28px;
+}
+.techbella.techbella-options .techbella-submessage-info {
+	background: #eef6ff;
+	border: 0;
+	border-left: 4px solid var(--tb-sky);
+	color: #0b3a75;
+}
+.techbella.techbella-options .techbella-submessage-info p {
+	font-size: 13.5px !important;
+	line-height: 1.6;
+}
+.techbella.techbella-options .techbella-submessage-info a {
+	color: var(--tb-navy);
+	font-weight: 600;
+}
+.techbella.techbella-options .techbella-field-heading {
+	background: var(--tb-soft);
+	color: var(--tb-ink);
+	font-weight: 600;
+}
+
+@media (max-width: 782px) {
+	.techbella.techbella-options {
+		margin: 12px 10px 0 0;
+	}
+	.techbella.techbella-options .techbella-header-inner,
+	.techbella.techbella-options .techbella-content .techbella-field,
+	.techbella.techbella-options .techbella-footer {
+		padding-left: 16px;
+		padding-right: 16px;
+	}
+}
+
+/* ---------- Buttons inside fields (import / export / colour / upload) ---------- */
+.techbella.techbella-options .techbella-content .techbella-field .button {
+	border-radius: 8px;
+	box-shadow: none;
+}
+.techbella.techbella-options .techbella-content .techbella-field .button.button-primary {
+	background: linear-gradient(115deg, var(--tb-navy), var(--tb-blue));
+	border-color: transparent;
+	color: #fff;
+}
+.techbella.techbella-options .techbella-content .techbella-field .button.techbella-warning-primary {
+	background: #fff;
+	border: 1px solid #f3b8b3;
+	color: var(--tb-danger);
+}
+.techbella.techbella-options .techbella-content .techbella-field .button.techbella-warning-primary:hover {
+	background: #fef3f2;
+}
+.techbella.techbella-options .techbella-header .techbella-buttons .techbella-reset-all {
+	background: rgba(217, 45, 32, 0.9);
+	border-color: transparent;
+}
+.techbella.techbella-options .techbella-header .techbella-buttons .techbella-reset-all:hover {
+	background: #d92d20;
+	border-color: transparent;
+}
+
+/* ---------- Save feedback messages in the header ---------- */
+.techbella.techbella-options .techbella-header .techbella-form-result {
+	border-radius: 8px;
+	font-weight: 600;
+	font-size: 12.5px;
+	padding: 8px 14px;
+	opacity: 1;
+}
+.techbella.techbella-options .techbella-header .techbella-form-warning {
+	background: #fff4d6;
+	border: 1px solid #f7c948;
+	color: #7a4b00;
+}
+.techbella.techbella-options .techbella-header .techbella-form-success {
+	background: #e7f8ee;
+	color: #05603a;
+}
+
+/* =====================================================================
+   Layout v2 – top tab bar, card grid, sticky save bar.
+   Still presentation only: markup, fields and behaviour are untouched.
+   ===================================================================== */
+
+.techbella.techbella-options .techbella-container {
+	overflow: visible;
+	background: transparent;
+	border: 0;
+	box-shadow: none;
+}
+.techbella.techbella-options .techbella-header-inner {
+	border-radius: 14px 14px 0 0;
+}
+.techbella.techbella-options .techbella-wrapper {
+	background: #f3f6fb;
+	border: 1px solid var(--tb-line);
+	border-top: 0;
+}
+
+/* ---------- Tabs across the top ---------- */
+.techbella.techbella-options .techbella-nav-background {
+	display: none;
+}
+.techbella.techbella-options .techbella-nav {
+	float: none;
+	width: auto;
+	background: #fff;
+	border-bottom: 1px solid var(--tb-line);
+	position: relative;
+	z-index: 5;
+}
+.techbella.techbella-options .techbella-nav > ul {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 2px;
+	padding: 0 18px;
+}
+.techbella.techbella-options .techbella-nav > ul > li {
+	position: relative;
+	margin: 0;
+}
+.techbella.techbella-options .techbella-nav > ul > li > a {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin: 0;
+	padding: 15px 14px 13px;
+	border-radius: 0;
+	border-bottom: 3px solid transparent;
+	background: transparent;
+	box-shadow: none;
+	color: var(--tb-muted);
+	font-weight: 500;
+	white-space: nowrap;
+}
+.techbella.techbella-options .techbella-nav > ul > li > a .techbella-tab-icon {
+	margin: 0;
+	width: auto;
+}
+.techbella.techbella-options .techbella-nav > ul > li > a:hover {
+	background: transparent;
+	color: var(--tb-ink);
+	border-bottom-color: #cfd6e4;
+}
+.techbella.techbella-options .techbella-nav > ul > li > a.techbella-active,
+.techbella.techbella-options .techbella-nav > ul > li.techbella-tab-expanded > a {
+	background: transparent;
+	box-shadow: none;
+	color: var(--tb-navy);
+	font-weight: 600;
+	border-bottom-color: var(--tb-blue);
+}
+.techbella.techbella-options .techbella-nav > ul > li.techbella-tab-expanded > a .techbella-tab-icon {
+	color: var(--tb-blue);
+}
+/* chevron for the tab that has sub-tabs */
+.techbella.techbella-options .techbella-nav > ul > li > a.techbella-arrow::after {
+	position: static;
+	margin-left: 2px;
+	transform: rotate(90deg);
+}
+/* sub-tabs open as a small menu under their tab */
+.techbella.techbella-options .techbella-nav > ul > li > ul {
+	position: absolute;
+	top: 100%;
+	left: 0;
+	min-width: 170px;
+	padding: 6px;
+	background: #fff;
+	border: 1px solid var(--tb-line);
+	border-radius: 10px;
+	box-shadow: 0 12px 28px rgba(16, 24, 40, 0.14);
+}
+.techbella.techbella-options .techbella-nav > ul > li > ul li a {
+	padding: 9px 12px;
+	border-radius: 7px;
+	color: var(--tb-text);
+	font-size: 13px;
+}
+.techbella.techbella-options .techbella-nav > ul > li > ul li a:hover {
+	background: var(--tb-soft);
+}
+.techbella.techbella-options .techbella-nav > ul > li > ul li a.techbella-active {
+	background: var(--tb-tint);
+	color: var(--tb-navy);
+}
+
+/* ---------- Settings as cards ---------- */
+.techbella.techbella-options .techbella-content {
+	margin-left: 0;
+	background: transparent;
+}
+.techbella.techbella-options .techbella-section:not(.hidden) {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 16px;
+	padding: 22px;
+	align-items: start;
+}
+.techbella.techbella-options .techbella-section > .techbella-section-title {
+	grid-column: 1 / -1;
+	background: transparent;
+	border: 0;
+	padding: 4px 2px 0;
+}.techbella.techbella-options .techbella-content .techbella-section > .techbella-field{
+	margin: 0;
+	padding: 18px 20px;
+	background: #fff;
+	border: 1px solid var(--tb-line);
+	border-radius: 12px;
+	box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
+	transition: border-color 0.15s, box-shadow 0.15s;
+}
+.techbella.techbella-options .techbella-content .techbella-section > .techbella-field:hover {
+	border-color: #c9d6ee;
+	box-shadow: 0 4px 14px rgba(16, 24, 40, 0.07);
+}/* wide controls take the full row */,
+.techbella.techbella-options .techbella-section > .techbella-field-code_editor,
+.techbella.techbella-options .techbella-section > .techbella-field-backup,
+.techbella.techbella-options .techbella-section > .techbella-field-submessage,
+.techbella.techbella-options .techbella-section > .techbella-field-heading,
+.techbella.techbella-options .techbella-section > .techbella-field-image_select{
+	grid-column: 1 / -1;
+}
+/* label on top, control underneath */
+.techbella.techbella-options .techbella-section > .techbella-field > .techbella-title {
+	float: none;
+	width: auto;
+	margin-bottom: 12px;
+}
+.techbella.techbella-options .techbella-section > .techbella-field > .techbella-fieldset {
+	float: none;
+	width: auto;
+}
+.techbella.techbella-options .techbella-section > .techbella-field > .techbella-title h4 {
+	margin: 0;
+	display: inline-block;
+}
+.techbella.techbella-options .techbella-section > .techbella-field-submessage {
+	padding: 0;
+	overflow: hidden;
+}
+.techbella.techbella-options .techbella-section > .techbella-field-heading {
+	padding: 12px 20px;
+}
+
+/* ---------- Sticky save bar ---------- */
+.techbella.techbella-options .techbella-footer {
+	position: sticky;
+	bottom: 0;
+	z-index: 6;
+	background: rgba(255, 255, 255, 0.96);
+	border: 1px solid var(--tb-line);
+	border-radius: 0 0 14px 14px;
+	box-shadow: 0 -6px 18px rgba(16, 24, 40, 0.07);
+}
+
+@media (max-width: 960px) {
+	.techbella.techbella-options .techbella-section:not(.hidden) {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+@media (max-width: 782px) {
+	.techbella.techbella-options .techbella-section:not(.hidden) {
+		padding: 14px;
+		gap: 12px;
+	}
+}
+
+/* equal-height cards per row */
+.techbella.techbella-options .techbella-section:not(.hidden) {
+	align-items: stretch;
+}
+
+/* sub-tabs: a second row under the tab bar instead of a floating menu */
+.techbella.techbella-options .techbella-nav > ul {
+	position: relative;
+}
+.techbella.techbella-options .techbella-nav > ul > li {
+	position: static;
+}
+.techbella.techbella-options .techbella-nav > ul > li > ul {
+	top: 100%;
+	left: 0;
+	right: 0;
+	min-width: 0;
+	display: flex;
+	gap: 6px;
+	padding: 10px 22px;
+	background: #fff;
+	border: 0;
+	border-top: 1px solid var(--tb-line);
+	border-bottom: 1px solid var(--tb-line);
+	border-radius: 0;
+	box-shadow: none;
+}
+.techbella.techbella-options .techbella-nav > ul > li:not(.techbella-tab-expanded) > ul {
+	display: none;
+}
+.techbella.techbella-options .techbella-nav > ul > li > ul li {
+	margin: 0;
+}
+.techbella.techbella-options .techbella-nav > ul > li > ul li a {
+	padding: 6px 14px;
+	border-radius: 999px;
+	border: 1px solid var(--tb-line);
+	background: #fff;
+	margin: 0;
+}
+.techbella.techbella-options .techbella-nav > ul > li > ul li a.techbella-active {
+	background: var(--tb-blue);
+	border-color: var(--tb-blue);
+	color: #fff;
+}
+.techbella.techbella-options .techbella-wrapper:has(.techbella-nav li.techbella-tab-expanded > ul) .techbella-content {
+	padding-top: 52px;
+}
+
+/* search results and "show all settings" use the same card grid */
+.techbella.techbella-options .techbella-wrapper.techbella-search-all .techbella-section,
+.techbella.techbella-options .techbella-wrapper.techbella-show-all .techbella-section {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	column-gap: 16px;
+	row-gap: 0;
+	padding: 0 22px;
+	align-items: stretch;
+}
+.techbella.techbella-options .techbella-wrapper.techbella-search-all .techbella-section > .techbella-field,
+.techbella.techbella-options .techbella-wrapper.techbella-show-all .techbella-section > .techbella-field {
+	margin-top: 16px;
+}
+.techbella.techbella-options .techbella-wrapper.techbella-show-all .techbella-section > .techbella-section-title {
+	padding-top: 22px;
+}
+.techbella.techbella-options .techbella-wrapper.techbella-search-all .techbella-content,
+.techbella.techbella-options .techbella-wrapper.techbella-show-all .techbella-content {
+	padding-top: 0;
+	padding-bottom: 22px;
+}
+@media (max-width: 960px) {
+	.techbella.techbella-options .techbella-wrapper.techbella-search-all .techbella-section,
+	.techbella.techbella-options .techbella-wrapper.techbella-show-all .techbella-section {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+/* =====================================================================
+   Layout v3 – compact switch rows, group headings, clearer text
+   ===================================================================== */
+
+/* readable descriptions */
+.techbella.techbella-options .techbella-field .techbella-desc-text {
+	font-size: 12.5px;
+	line-height: 1.55;
+	color: #667085;
+	margin-top: 10px;
+}
+.techbella.techbella-options .techbella-field-switcher .techbella-desc-text,
+.techbella.techbella-options .techbella-field-switcher .techbella-title {
+	margin-top: 0;
+}
+.techbella.techbella-options .techbella-section > .techbella-field > .techbella-title h4 {
+	font-size: 14px;
+}
+
+/* switch cards: label + help on the left, switch on the right */
+.techbella.techbella-options .techbella-section > .techbella-field-switcher {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) auto;
+	grid-template-rows: auto auto;
+	column-gap: 18px;
+	align-items: center;
+	align-content: center;
+	min-height: 78px;
+}
+.techbella.techbella-options .techbella-section > .techbella-field-switcher > .techbella-title {
+	grid-column: 1;
+	grid-row: 1;
+	margin: 0 0 4px;
+}
+.techbella.techbella-options .techbella-section > .techbella-field-switcher > .techbella-fieldset {
+	display: contents;
+}
+.techbella.techbella-options .techbella-section > .techbella-field-switcher .techbella--switcher {
+	grid-column: 2;
+	grid-row: 1 / span 2;
+	align-self: center;
+}
+.techbella.techbella-options .techbella-section > .techbella-field-switcher .techbella-desc-text {
+	grid-column: 1;
+	grid-row: 2;
+	margin: 0;
+}
+.techbella.techbella-options .techbella-section > .techbella-field-switcher .clear {
+	display: none;
+}
+
+/* active switch cards get a gentle accent */
+.techbella.techbella-options .techbella-section > .techbella-field-switcher:has(.techbella--switcher.techbella--active) {
+	border-color: #bcd3f7;
+	background: linear-gradient(180deg, #fff, #f7faff);
+}
+
+/* group headings */
+.techbella.techbella-options .tb-group-title {
+	grid-column: 1 / -1;
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin: 10px 2px 0;
+	color: var(--tb-navy);
+	font-size: 12px;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+}
+.techbella.techbella-options .tb-group-title::after {
+	content: "";
+	flex: 1;
+	height: 1px;
+	background: var(--tb-line);
+}
+.techbella.techbella-options .tb-group-title:first-child {
+	margin-top: 0;
+}
+
+/* cleaner controls */
+.techbella.techbella-options .techbella-fieldset select {
+	min-width: 220px;
+	max-width: 100%;
+	height: 38px;
+}
+.techbella.techbella-options .techbella-fieldset input[type="number"] {
+	height: 38px;
+	width: 110px;
+}
+.techbella.techbella-options .techbella-fieldset input.techbella--is-unit {
+	width: 90px;
+}
+.techbella.techbella-options .techbella-field-radio .techbella--inline-list li,
+.techbella.techbella-options .techbella-field-radio ul li {
+	margin: 0 14px 6px 0;
+}
+.techbella.techbella-options .techbella-field-radio .techbella--inline-list {
+	display: flex;
+	flex-wrap: wrap;
+}
+
+/* Import / Export */
+.techbella.techbella-options .techbella-field-backup {
+	padding: 22px 24px !important;
+}
+.techbella.techbella-options .tb-backup-title {
+	margin: 0 0 4px;
+	font-size: 14px;
+	font-weight: 600;
+	color: var(--tb-ink);
+}
+.techbella.techbella-options .tb-backup-desc {
+	margin: 0 0 12px;
+	color: var(--tb-muted);
+	font-size: 12.5px;
+}
+.techbella.techbella-options .techbella-field-backup textarea {
+	width: 100%;
+	min-height: 120px;
+	border: 1px solid #cfd6e4;
+	border-radius: 10px;
+	font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+	font-size: 12px;
+	padding: 12px;
+	margin-bottom: 12px;
+	box-sizing: border-box;
+}
+.techbella.techbella-options .techbella-field-backup textarea.techbella-export-data {
+	background: var(--tb-soft);
+}
+.techbella.techbella-options .techbella-field-backup hr {
+	margin: 24px 0;
+	border: 0;
+	border-top: 1px solid var(--tb-line);
+}
+.techbella.techbella-options .techbella-field-backup .button {
+	margin-right: 8px;
+}
+
+/* Custom CSS editor */
+.techbella.techbella-options .techbella-field-code_editor .CodeMirror {
+	border: 1px solid #1f2937;
+	border-radius: 10px;
+	overflow: hidden;
+}
+
+/* =====================================================================
+   Small screens: keep the section tabs (the framework hides them) and
+   show one section at a time instead of one very long page.
+   ===================================================================== */
+@media (max-width: 782px) {
+	.techbella.techbella-options .techbella-header-inner h1 small {
+		display: block;
+		margin: 4px 0 0;
+	}
+	.techbella.techbella-options .techbella-header-right {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 8px;
+		justify-content: center;
+	}
+	.techbella.techbella-options .techbella-header-right .techbella-search {
+		order: 5;
+		width: 100%;
+		margin: 0;
+	}
+	.techbella.techbella-options .techbella-header-right .techbella-search input {
+		width: 100%;
+		box-sizing: border-box;
+		height: 38px;
+	}
+	.techbella.techbella-options .techbella-header-right .techbella-buttons {
+		float: none;
+		margin: 0;
+	}
+	.techbella.techbella-options .techbella-header-right .techbella-form-result {
+		width: 100%;
+		order: 6;
+		margin: 0;
+	}
+
+	.techbella.techbella-options .techbella-nav {
+		display: block !important;
+	}
+	.techbella.techbella-options .techbella-nav > ul {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0;
+		padding: 4px 6px 0;
+	}
+	.techbella.techbella-options .techbella-nav > ul > li {
+		display: contents;
+	}
+	.techbella.techbella-options .techbella-nav > ul > li > a {
+		flex: 1 1 auto;
+		justify-content: center;
+		padding: 11px 10px 9px;
+		font-size: 12.5px;
+		white-space: nowrap;
+	}
+	.techbella.techbella-options .techbella-nav > ul > li > a.techbella-arrow::after {
+		display: none;
+	}
+	.techbella.techbella-options .techbella-nav > ul > li > ul {
+		order: 99;
+		flex: 1 1 100%;
+		position: static;
+		flex-wrap: wrap;
+		padding: 8px 6px;
+		margin: 0 -6px;
+	}
+	.techbella.techbella-options .techbella-nav > ul > li:not(.techbella-tab-expanded) > ul {
+		display: none !important;
+	}
+	.techbella.techbella-options .techbella-nav > ul > li.techbella-tab-expanded > ul {
+		display: flex !important;
+	}
+	/* only the selected section (search / show-all keep showing everything) */
+	.techbella.techbella-options .techbella-wrapper:not(.techbella-search-all):not(.techbella-show-all) .techbella-section.hidden {
+		display: none !important;
+	}
+	.techbella.techbella-options .techbella-wrapper:has(.techbella-nav li.techbella-tab-expanded > ul) .techbella-content {
+		padding-top: 0;
+	}
+	.techbella.techbella-options .techbella-expand-all {
+		display: none !important;
+	}
+}
+
+/* =====================================================================
+   Phones, round 2: tighter header, icon-over-label tabs, roomier controls
+   ===================================================================== */
+@media (max-width: 782px) {
+	.techbella.techbella-options {
+		margin: 8px 8px 0 0;
+	}
+	.techbella.techbella-options .techbella-header-inner {
+		padding: 14px 14px 12px;
+	}
+	.techbella.techbella-options .techbella-header-inner h1 {
+		font-size: 16px;
+		margin-bottom: 8px;
+	}
+	.techbella.techbella-options .techbella-header-inner h1 small {
+		font-size: 11px;
+	}
+	.techbella.techbella-options .techbella-header-left h1 .button {
+		margin-top: 8px;
+		height: 28px;
+		min-height: 28px;
+		line-height: 26px;
+		padding: 0 12px;
+		font-size: 11.5px;
+	}
+	.techbella.techbella-options .techbella-header-right {
+		margin-top: 4px;
+		gap: 6px;
+	}
+	.techbella.techbella-options .techbella-header .techbella-buttons .button {
+		height: 32px;
+		min-height: 32px;
+		line-height: 30px;
+		padding: 0 12px;
+		font-size: 12px;
+	}
+	.techbella.techbella-options .techbella-header-right .techbella-search input {
+		height: 34px;
+	}
+
+	/* tabs: icon above label, four per row */
+	.techbella.techbella-options .techbella-nav > ul {
+		padding: 4px 4px 0;
+	}
+	.techbella.techbella-options .techbella-nav > ul > li > a {
+		flex: 1 1 25%;
+		flex-direction: column;
+		gap: 4px;
+		padding: 9px 4px 7px;
+		font-size: 11px;
+		line-height: 1.2;
+		text-align: center;
+		white-space: normal;
+		min-width: 0;
+	}
+	.techbella.techbella-options .techbella-nav > ul > li > a .techbella-tab-icon {
+		font-size: 15px;
+	}
+
+	/* the tab already names the section */
+	.techbella.techbella-options .techbella-section > .techbella-section-title {
+		display: none !important;
+	}
+	.techbella.techbella-options .techbella-section:not(.hidden),
+	.techbella.techbella-options .techbella-section {
+		padding: 12px;
+	}
+
+	/* cards and controls */
+	.techbella.techbella-options .techbella-content .techbella-section > .techbella-field {
+		padding: 14px 14px;
+	}
+	.techbella.techbella-options .techbella-fieldset select,
+	.techbella.techbella-options .techbella-fieldset input[type="text"] {
+		width: 100%;
+		min-width: 0;
+		box-sizing: border-box;
+		font-size: 13px;
+	}
+	.techbella.techbella-options .techbella-fieldset select {
+		padding-right: 28px;
+		text-overflow: ellipsis;
+	}
+	.techbella.techbella-options .techbella-field-backup textarea {
+		min-height: 90px;
+	}
+	.techbella.techbella-options .techbella-field-backup textarea.techbella-export-data {
+		min-height: 140px;
+	}
+	.techbella.techbella-options .techbella-field-backup .button {
+		margin-bottom: 6px;
+	}
+	.techbella.techbella-options .tb-group-title {
+		margin-top: 4px;
+		font-size: 11px;
+	}
+
+	/* slimmer sticky bar */
+	.techbella.techbella-options .techbella-footer {
+		padding: 8px 12px;
+	}
+	.techbella.techbella-options .techbella-footer .techbella-buttons .button {
+		height: 34px;
+		min-height: 34px;
+		line-height: 32px;
+		padding: 0 18px;
+	}
+}
+@media (max-width: 400px) {
+	.techbella.techbella-options .techbella-nav > ul > li > a {
+		flex-basis: 33%;
+	}
+}
+@media (max-width: 782px) {
+	.techbella.techbella-options .techbella-nav > ul > li > a {
+		box-sizing: border-box;
+	}
+}
+@media (max-width: 782px) {
+	.techbella.techbella-options .techbella-section > .techbella-field-heading {
+		font-size: 13px;
+		padding: 10px 14px;
+	}
+}
+
+/* =====================================================================
+   Desktop: left sidebar navigation (cards, header and save bar unchanged).
+   Phones keep the compact tab grid above.
+   ===================================================================== */
+@media (min-width: 783px) {
+	.techbella.techbella-options .techbella-wrapper {
+		background: #f3f6fb;
+	}
+	.techbella.techbella-options .techbella-nav-background {
+		display: block;
+		width: 232px;
+		background: #fff;
+		border-right: 1px solid var(--tb-line);
+	}
+	.techbella.techbella-options .techbella-nav {
+		float: left;
+		width: 232px;
+		background: transparent;
+		border-bottom: 0;
+	}
+	.techbella.techbella-options .techbella-nav > ul {
+		display: block;
+		padding: 14px 10px 18px;
+	}
+	.techbella.techbella-options .techbella-nav > ul > li {
+		position: relative;
+		margin: 0 0 2px;
+	}
+	.techbella.techbella-options .techbella-nav > ul > li > a {
+		display: flex;
+		align-items: center;
+		gap: 10px;
+		padding: 11px 14px;
+		border: 0;
+		border-radius: 8px;
+		white-space: normal;
+		color: var(--tb-text);
+		font-weight: 500;
+	}
+	.techbella.techbella-options .techbella-nav > ul > li > a .techbella-tab-icon {
+		width: 18px;
+		text-align: center;
+		color: #98a2b3;
+	}
+	.techbella.techbella-options .techbella-nav > ul > li > a:hover {
+		background: #eaf0fa;
+		color: var(--tb-ink);
+		border: 0;
+	}
+	.techbella.techbella-options .techbella-nav > ul > li > a.techbella-active,
+	.techbella.techbella-options .techbella-nav > ul > li.techbella-tab-expanded > a {
+		background: var(--tb-tint);
+		color: var(--tb-navy);
+		font-weight: 600;
+		border: 0;
+		box-shadow: inset 3px 0 0 var(--tb-blue);
+	}
+	.techbella.techbella-options .techbella-nav > ul > li > a.techbella-active .techbella-tab-icon,
+	.techbella.techbella-options .techbella-nav > ul > li.techbella-tab-expanded > a .techbella-tab-icon {
+		color: var(--tb-blue);
+	}
+	.techbella.techbella-options .techbella-nav > ul > li > a.techbella-arrow::after {
+		position: absolute;
+		right: 14px;
+		top: 50%;
+		margin: 0;
+		transform: translateY(-50%) rotate(90deg);
+	}
+	.techbella.techbella-options .techbella-nav > ul > li.techbella-tab-expanded > a.techbella-arrow::after {
+		transform: translateY(-50%) rotate(-90deg);
+	}
+
+	/* sub-items: plain indented links under their parent */
+	.techbella.techbella-options .techbella-nav > ul > li > ul {
+		position: static;
+		display: none;
+		min-width: 0;
+		padding: 2px 0 6px;
+		margin: 0;
+		background: transparent;
+		border: 0;
+		border-radius: 0;
+		box-shadow: none;
+	}
+	.techbella.techbella-options .techbella-nav > ul > li.techbella-tab-expanded > ul {
+		display: block;
+	}
+	.techbella.techbella-options .techbella-nav > ul > li > ul li a {
+		display: block;
+		padding: 8px 14px 8px 42px;
+		border: 0;
+		border-radius: 8px;
+		background: transparent;
+		color: var(--tb-muted);
+		font-size: 12.5px;
+		font-weight: 400;
+	}
+	.techbella.techbella-options .techbella-nav > ul > li > ul li a:hover {
+		background: #eaf0fa;
+		color: var(--tb-ink);
+	}
+	.techbella.techbella-options .techbella-nav > ul > li > ul li a.techbella-active {
+		background: transparent;
+		border: 0;
+		color: var(--tb-blue);
+		font-weight: 600;
+	}
+
+	.techbella.techbella-options .techbella-content {
+		margin-left: 232px;
+	}
+	.techbella.techbella-options .techbella-wrapper:has(.techbella-nav li.techbella-tab-expanded > ul) .techbella-content {
+		padding-top: 0;
+	}
+	.techbella.techbella-options .techbella-wrapper.techbella-search-all .techbella-content,
+	.techbella.techbella-options .techbella-wrapper.techbella-show-all .techbella-content {
+		margin-left: 0;
+	}
+}
+
+/* two card columns only when there is room beside the sidebar */
+@media (min-width: 783px) and (max-width: 1180px) {
+	.techbella.techbella-options .techbella-section:not(.hidden),
+	.techbella.techbella-options .techbella-wrapper.techbella-search-all .techbella-section,
+	.techbella.techbella-options .techbella-wrapper.techbella-show-all .techbella-section {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+@media (min-width: 783px) {
+	.techbella.techbella-options .techbella-nav-background {
+		z-index: 0;
+		pointer-events: none;
+	}
+	.techbella.techbella-options .techbella-nav {
+		z-index: 5;
+	}
+}
+@media (min-width: 783px) {
+	.techbella.techbella-options .techbella-wrapper.techbella-search-all .techbella-nav-background {
+		display: none;
+	}
+}
+
+/* "Show all settings": the sidebar is hidden by the framework, so drop its background too */
+@media (min-width: 783px) {
+	.techbella.techbella-options .techbella-wrapper.techbella-show-all .techbella-nav-background,
+	.techbella.techbella-options .techbella-wrapper.techbella-show-all .techbella-nav {
+		display: none;
+	}
+	.techbella.techbella-options .techbella-wrapper.techbella-show-all .techbella-content {
+		margin-left: 0;
+	}
+	.techbella.techbella-options .techbella-wrapper.techbella-show-all .techbella-section > .techbella-section-title {
+		display: block;
+		margin-top: 14px;
+		padding: 14px 4px 4px;
+		border-bottom: 1px solid var(--tb-line);
+	}
+}
+@media (min-width: 783px) {
+	.techbella.techbella-options .techbella-wrapper.techbella-show-all .techbella-section {
+		display: grid !important;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 16px;
+		padding: 0 22px 22px;
+		align-items: stretch;
+	}
+	.techbella.techbella-options .techbella-wrapper.techbella-show-all .techbella-section > .techbella-section-title {
+		grid-column: 1 / -1;
+		margin: 10px 0 0;
+	}
+	.techbella.techbella-options .techbella-wrapper.techbella-show-all .techbella-section > .techbella-field {
+		margin: 0;
+	}
+}
+@media (min-width: 783px) and (max-width: 1180px) {
+	.techbella.techbella-options .techbella-wrapper.techbella-show-all .techbella-section {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
